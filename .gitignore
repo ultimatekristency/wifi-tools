@@ -1,0 +1,10 @@
+# External upstream clones — not part of this repo.
+# Re-fetch them with: ./scripts/reclone-external.sh
+WiPy/
+wifiphisher/
+roguehostapd/
+extra-phishing-pages/
+
+# Victim/personal data and build junk — never publish.
+captive-spot/session_logs.txt
+captive-spot/__pycache__/

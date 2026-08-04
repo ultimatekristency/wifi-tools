@@ -1,0 +1,24 @@
+# wifiraid configuration.
+# Missing keys fall back to these defaults.
+
+[rotation]
+enabled = true
+recheck_interval_secs = 120
+confirm_threshold = 0.7
+watch_window_secs = 60
+restart_immediately = true
+
+[notification]
+sound = "bip"
+popup = true
+
+[portal]
+mode = "verify_handshake"
+on_success = "shutdown"
+# hardcoded_password = ""
+
+[deauth]
+target = "broadcast"
+channel = "auto"
+# fixed_channel = 6
+burst_size = 50
